@@ -46,3 +46,5 @@ The Arise logo, student campaign, transport image, cleaning illustration and man
 
 ## Test repository
 Publish this edition in the testarise repository. The canonical URLs identify production. This preview includes no CNAME and its pages request no indexing. Leave the test repository custom domain field empty.
+
+The homepage uses an AI-generated project-planning illustration. The woodland stream image is an AI-assisted adaptation of the credited USGS stream photograph. Both are illustrative.

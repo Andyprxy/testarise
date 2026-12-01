@@ -43,3 +43,15 @@ main .company-grid span {font-size:11px}
 input,textarea,select,.field,.hero-top>* {min-width:0;max-width:100%}
 .geo-example {margin-top:22px}
 .geo-example img {width:100%;aspect-ratio:2.2;object-fit:cover;border-radius:10px}
+
+.division-directory {grid-template-columns:repeat(3,minmax(0,1fr))}
+.division-directory .featured-division {grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
+.featured-division .service-image {height:100%;min-height:270px;position:relative}
+.featured-division .service-image img {position:absolute;inset:0}
+.featured-division .service-body {justify-content:center;padding:clamp(24px,3.6vw,54px)}
+.featured-division h3 {font-size:clamp(28px,3vw,42px);max-width:26ch}
+.division-services summary {color:var(--ink)}
+.capabilities {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-bottom:18px}
+.capabilities h4 {font-size:14px;line-height:1.4}
+.capabilities h4 a {text-decoration:underline;text-underline-offset:3px}
+.capabilities ul {margin:8px 0 0;padding-left:16px;color:var(--muted);font-size:13px}

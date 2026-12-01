@@ -27,3 +27,10 @@
 @media(prefers-reduced-motion:reduce) {
  *,*::before,*::after {scroll-behavior:auto!important;animation:none!important;transition:none!important}
 }
+
+@media(max-width:800px) {
+ .division-directory {grid-template-columns:1fr}
+ .division-directory .featured-division {grid-template-columns:1fr}
+ .featured-division .service-image {min-height:0;height:clamp(190px,38vw,290px)}
+}
+@media(max-width:560px) {.capabilities {grid-template-columns:1fr}}
