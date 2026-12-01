@@ -1,8 +1,8 @@
 document.querySelector('#year').textContent = new Date().getFullYear();
 // Preserve bookmarked sections from the single-page site.
-const legacyRoutes = { '#company-profile': '/about/', '#questions': '/faqs/', '#market': '/about/#market' };
+const legacyRoutes = { '#company-profile': './about/', '#questions': './faqs/', '#market': './about/#market' };
 function followLegacyLink() {
-  if (location.pathname === '/' && Object.hasOwn(legacyRoutes, location.hash)) {
+  if (document.querySelector('main #about') && Object.hasOwn(legacyRoutes, location.hash)) {
     location.replace(legacyRoutes[location.hash]);
   }
 }

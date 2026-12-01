@@ -9,7 +9,7 @@ Static corporate website for arise-op.co.za. The homepage introduces the company
 3. In the repository’s Pages settings, confirm that the publication source serves the repository root and that the custom domain is arise-op.co.za. The supplied CNAME is preserved. No build command or package installation is needed.
 4. After publication open the homepage, visit a division from the dropdown and follow its enquiry button. Check that the division is selected and the correct services appear.
 
-To preview locally, run `python -m http.server 8000` in the extracted repository root and open http://localhost:8000/. Root-relative paths target the custom domain or a local web server mounted at its root.
+To preview locally, run `python -m http.server 8000` in the extracted repository root and open http://localhost:8000/. Navigation and assets use document-relative paths. The custom 404 uses a deployment-specific base URL.
 
 ## Content and layout
 
@@ -43,3 +43,6 @@ The Arise logo, student campaign, transport image, cleaning illustration and man
 - Aerial photograph of the Chickasha wastewater treatment plant. USGS, public domain. https://www.usgs.gov/media/images/aerial-drone-photograph-showing-chickasha-wastewater-treatment-plant
 - Scientist recording observations at a stream sampling site. USGS, public domain. https://www.usgs.gov/media/images/usgs-scientist-records-information-a-sampling-site
 - Water sampling on the Missouri River floodplain. USGS, public domain. https://www.usgs.gov/media/images/water-sampling-floodplain-missouri-river
+
+## Test repository
+Publish this edition in the testarise repository. The canonical URLs identify production. This preview includes no CNAME and its pages request no indexing. Leave the test repository custom domain field empty.
