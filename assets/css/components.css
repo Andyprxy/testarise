@@ -1,0 +1,45 @@
+.crumb {padding-top:20px;font-size:12px;color:var(--muted)}
+.crumb a:hover,.footer a:hover {text-decoration:underline}
+.crumb span {color:var(--ink)}
+.dropdown {position:relative}
+.dropdown summary {padding:10px 0;gap:6px}
+.dropdown summary::after {content:'⌄';font-size:14px}
+.dropdown[open] summary::after {content:'⌃'}
+.dropdown>div {position:absolute;top:100%;left:-16px;width:280px;background:var(--paper);padding:10px 18px;border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 36px #162e4c20}
+.dropdown>div a {display:block}
+.dropdown:has([aria-current]) summary {color:#914900}
+.hero-photo {max-width:none}
+.hero-photo img {height:clamp(280px,31vw,460px)!important;aspect-ratio:auto;object-fit:cover}
+.hero figure:has(img[src*="students"]) img {object-fit:contain;background:#d2d2d2}
+.photo-note {max-width:none}
+.service-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+.service-image {display:block;height:clamp(200px,17vw,265px)}
+.service .text-link {align-self:flex-start}
+.service .service-body {padding:24px 28px}
+.feature {display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:clamp(30px,6vw,85px);padding-block:65px}
+.feature img {width:100%;aspect-ratio:1.5;object-fit:cover;border-radius:14px}
+.feature p {margin:20px 0}
+.category-nav,.related {display:flex;gap:12px 25px;flex-wrap:wrap}
+.category-nav a {font-size:14px;color:#794405;border-bottom:1px solid #d8b888;padding:8px 0}
+.technical {display:grid;grid-template-columns:1fr 1.5fr;gap:8%;border-top:2px solid var(--gold);padding-top:30px}
+.technical h2 {font-size:clamp(30px,3.3vw,48px)}
+.technical h3 {font-size:24px;margin-bottom:9px}
+.service-row {padding:0 0 22px}
+.service-row+.service-row {padding-top:22px;border-top:1px solid var(--line)}
+.service-row p {max-width:64ch;font-size:15px}
+.section:has(.technical) {padding-block:12px 35px}
+.company-grid span {color:#665747}
+main .company-grid {padding:24px;border:1px solid var(--line);border-radius:12px;font-size:17px}
+main .company-grid span {font-size:11px}
+.vision-note+.outlook-panel {margin-top:24px}
+.footer-grid {grid-template-columns:1.25fr .8fr 1fr 1fr;gap:36px}
+.footer address {font-style:normal;color:#cbd8e6}
+.footer-links a {overflow-wrap:anywhere}
+.section>p+p {margin-top:16px}
+#copy-draft {background:transparent;border-width:0 0 1px}
+#form-status a {text-decoration:underline}
+.js-action {display:none}
+.has-js .js-action {display:inline-flex}
+input,textarea,select,.field,.hero-top>* {min-width:0;max-width:100%}
+.geo-example {margin-top:22px}
+.geo-example img {width:100%;aspect-ratio:2.2;object-fit:cover;border-radius:10px}
