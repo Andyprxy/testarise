@@ -35,7 +35,10 @@
     "Explore a fictional CJ Students resident’s home screen, room details and service menu, including the entry point for housekeeping feedback."
   ]
 };
+<<<<<<< HEAD
  const assets = new URL('./', document.currentScript.src);
+=======
+>>>>>>> b8eb02c600d2434106f2f908bf67beb468856d6f
  for (const section of document.querySelectorAll('[data-explorer]')) {
    const residence = section.querySelector('[data-res]');
    const buttons = [...section.querySelectorAll('[data-choice]')];
@@ -55,6 +58,7 @@
      const caption = section.querySelector('[data-caption]');
      section.querySelector('[data-head]').textContent=title;
      section.querySelector('[data-body]').textContent=text;
+<<<<<<< HEAD
      preview.src = new URL(file + '.webp', preview.src).href;
      preview.alt=alt;
      caption.textContent=name+' · '+label;
@@ -62,6 +66,12 @@
      const tourUrl = new URL(tourLink.href);
      tourUrl.search = new URLSearchParams({residence: key, view: staff ? department : 'student'});
      tourLink.href = tourUrl.href;
+=======
+     preview.src='/ReziFlow/public-assets/previews/'+file+'.webp';
+     preview.alt=alt;
+     caption.textContent=name+' · '+label;
+     section.querySelector('[data-open]').href='/ReziFlow/demo/tour/?'+new URLSearchParams({residence:key,view:staff?department:'student'});
+>>>>>>> b8eb02c600d2434106f2f908bf67beb468856d6f
      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && typeof preview.animate === 'function') {
        for (const item of [preview,section.querySelector('.rx-description')]) {
          for (const motion of item.getAnimations()) motion.cancel();

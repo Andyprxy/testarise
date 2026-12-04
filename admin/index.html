@@ -155,6 +155,7 @@
         
         // All 9 Explicit Routes
         const appRoutes = {
+<<<<<<< HEAD
             'vetting': { title: 'Student Hub', sub: 'Automated POPIA Database Sync', btnId: 'nav-vetting', path: '/admin/vetting/index.html' },
             'occupancy': { title: 'Occupancy', sub: 'Live Occupancy Overview', btnId: 'nav-occupancy', path: '/admin/occupancy/index.html' },
             'finance': { title: 'Finance', sub: 'Automated Ledger Reconciliation', btnId: 'nav-finance', path: '/admin/finance/index.html' },
@@ -164,6 +165,17 @@
             'access': { title: 'Access Control', sub: 'Visitor Gateway Activity', btnId: 'nav-access', path: '/admin/access/index.html' },
             'communication': { title: 'Outreach Network', sub: 'Student Portal Direct Messaging', btnId: 'nav-communication', path: '/admin/communication/index.html' },
             'driver': { title: 'Transport Ops', sub: 'Fleet Tracking & Driver Logistics', btnId: 'nav-driver', path: '/admin/driver/index.html' }
+=======
+            'vetting': { title: 'Student Hub', sub: 'Automated POPIA Database Sync', btnId: 'nav-vetting', path: '/ReziFlow/admin/vetting/index.html' },
+            'occupancy': { title: 'Occupancy', sub: 'Live Occupancy Overview', btnId: 'nav-occupancy', path: '/ReziFlow/admin/occupancy/index.html' },
+            'finance': { title: 'Finance', sub: 'Automated Ledger Reconciliation', btnId: 'nav-finance', path: '/ReziFlow/admin/finance/index.html' },
+            'inspections': { title: 'Facility Inspections', sub: 'Pre-Occupancy Binding Ledger', btnId: 'nav-inspections', path: '/ReziFlow/admin/inspections/index.html' },
+            'maintenance': { title: 'Facility Maintenance Ops', sub: 'Ticket Resolution & Asset Routing', btnId: 'nav-maintenance', path: '/ReziFlow/admin/maintenance/index.html' },
+            'security': { title: 'Security Ops Center', sub: 'Live Dispatch & Threat Monitoring', btnId: 'nav-security', path: '/ReziFlow/admin/security/index.html' },
+            'access': { title: 'Access Control', sub: 'Visitor Gateway Activity', btnId: 'nav-access', path: '/ReziFlow/admin/access/index.html' },
+            'communication': { title: 'Outreach Network', sub: 'Student Portal Direct Messaging', btnId: 'nav-communication', path: '/ReziFlow/admin/communication/index.html' },
+            'driver': { title: 'Transport Ops', sub: 'Fleet Tracking & Driver Logistics', btnId: 'nav-driver', path: '/ReziFlow/admin/driver/index.html' }
+>>>>>>> b8eb02c600d2434106f2f908bf67beb468856d6f
         };
 
         // GLOBAL UTILS
@@ -207,7 +219,11 @@
             if (window.innerWidth < 1024) window.toggleSidebar();
 
             if (!isSystemLoad) {
+<<<<<<< HEAD
                 const newUrl = engineId === 'vetting' ? '/admin/' : `/admin/?tab=${engineId}`;
+=======
+                const newUrl = engineId === 'vetting' ? '/ReziFlow/admin/' : `/ReziFlow/admin/?tab=${engineId}`;
+>>>>>>> b8eb02c600d2434106f2f908bf67beb468856d6f
                 window.history.pushState({ engineId }, title, newUrl);
             }
 
