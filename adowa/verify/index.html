@@ -83,7 +83,7 @@
                     btn.classList.add('hidden'); // Hide button on success to prevent double clicks
                     statusBox.classList.remove('hidden', 'bg-rose-50', 'text-rose-700');
                     statusBox.classList.add('bg-emerald-50', 'text-emerald-700');
-                    statusBox.innerHTML = '<i class="fa-solid fa-circle-check text-lg mb-2 block"></i> Account Verified!<br><a href="/adowa/signin/" class="underline mt-2 inline-block hover:text-emerald-900">Click here to sign in</a>';
+                    statusBox.innerHTML = '<i class="fa-solid fa-circle-check text-lg mb-2 block"></i> Account Verified!<br><a href="/ReziFlow/adowa/signin/" class="underline mt-2 inline-block hover:text-emerald-900">Click here to sign in</a>';
                 } else {
                     throw new Error(data.message || "Verification failed.");
                 }

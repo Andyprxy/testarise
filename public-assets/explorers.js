@@ -54,10 +54,10 @@
      const caption = section.querySelector('[data-caption]');
      section.querySelector('[data-head]').textContent=title;
      section.querySelector('[data-body]').textContent=text;
-     preview.src='/public-assets/previews/'+file+'.webp';
+     preview.src='/ReziFlow/public-assets/previews/'+file+'.webp';
      preview.alt=alt;
      caption.textContent=name+' · '+label;
-     section.querySelector('[data-open]').href='/demo/tour/?'+new URLSearchParams({residence:key,view:staff?department:'student'});
+     section.querySelector('[data-open]').href='/ReziFlow/demo/tour/?'+new URLSearchParams({residence:key,view:staff?department:'student'});
      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && typeof preview.animate === 'function') {
        for (const item of [preview,section.querySelector('.rx-description')]) {
          for (const motion of item.getAnimations()) motion.cancel();

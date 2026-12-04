@@ -1,4 +1,4 @@
-@font-face{font-family:"DM Sans";src:url("/public-assets/fonts/dm-sans-latin.woff2") format("woff2");font-weight:100 1000;font-style:normal;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("/ReziFlow/public-assets/fonts/dm-sans-latin.woff2") format("woff2");font-weight:100 1000;font-style:normal;font-display:swap}
 :root{--ink:#102b25;--signal:#a6f165;--paper:#fafbf6;--muted:#4d6058;--line:#d8dfd7;--forest:#122c23;--ease:cubic-bezier(.22,.85,.25,1);color-scheme:light;-webkit-text-size-adjust:100%;font-family:"DM Sans",Arial,sans-serif;color:var(--ink);background:var(--paper);scroll-padding-top:6rem}
 *,:before,:after{box-sizing:border-box}
 body{margin:0;font-size:1rem;line-height:1.55;-webkit-font-smoothing:antialiased}

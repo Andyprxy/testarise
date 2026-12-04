@@ -1116,7 +1116,7 @@
                 <h4 class="font-bold text-slate-800 mb-2">CJ Students Residency Terms</h4>
                 <p class="mb-4 text-slate-500">Please review the official lease agreement document before providing your signature.</p>
                 
-                <a href="/cj_students/lease.pdf" target="_blank" class="w-full bg-slate-200/80 hover:bg-slate-300 text-slate-700 font-bold rounded-[20px] py-3 mb-4 flex items-center justify-center gap-2 transition-colors tap-effect border border-slate-300">
+                <a href="/ReziFlow/cj_students/lease.pdf" target="_blank" class="w-full bg-slate-200/80 hover:bg-slate-300 text-slate-700 font-bold rounded-[20px] py-3 mb-4 flex items-center justify-center gap-2 transition-colors tap-effect border border-slate-300">
                     <i class="fa-solid fa-file-pdf text-rose-500"></i> Read Full Lease (PDF)
                 </a>
 
@@ -1383,7 +1383,7 @@
             const welcomeModal = document.getElementById('welcomeModal');
 
             if (!email || email === 'pending@student.com' || email === 'unknown@student.com') {
-                window.location.href = '/cj_students/signin';
+                window.location.href = '/ReziFlow/cjstudents/signin/';
                 return;
             }
 
@@ -2294,7 +2294,7 @@
 
         function openModal(id) { document.getElementById(id).classList.add('active'); }
         function closeModal(id) { document.getElementById(id).classList.remove('active'); }
-        function handleLogout() { localStorage.removeItem('reziflow_session'); window.location.href = '/cj_students/signin'; }
+        function handleLogout() { localStorage.removeItem('reziflow_session'); window.location.href = '/ReziFlow/cjstudents/signin/'; }
 
         function showToast(message, type) {
             const container = document.getElementById('toast-container'); const text = document.getElementById('toast-text'); const icon = document.getElementById('toast-icon');

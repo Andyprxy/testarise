@@ -157,16 +157,16 @@
         
         // All Explicit Routes modified for cjstudents repository structure
         const appRoutes = {
-            'vetting': { title: 'Student Hub', sub: 'Automated POPIA Database Sync', btnId: 'nav-vetting', path: '/cjstudents/admin/vetting/index.html' },
-            'occupancy': { title: 'Occupancy', sub: 'Live Occupancy Overview', btnId: 'nav-occupancy', path: '/cjstudents/admin/occupancy/index.html' },
-            'finance': { title: 'Finance', sub: 'Automated Ledger Reconciliation', btnId: 'nav-finance', path: '/cjstudents/admin/finance/index.html' },
-            'inspections': { title: 'Facility Inspections', sub: 'Pre-Occupancy Binding Ledger', btnId: 'nav-inspections', path: '/cjstudents/admin/inspections/index.html' },
-            'housekeeping': { title: 'Housekeeping Ops', sub: 'Sanitation & Cleaning Logistics', btnId: 'nav-housekeeping', path: '/cjstudents/admin/housekeeping/index.html' },
-            'maintenance': { title: 'Facility Maintenance Ops', sub: 'Ticket Resolution & Asset Routing', btnId: 'nav-maintenance', path: '/cjstudents/admin/maintenance/index.html' },
-            'security': { title: 'Security Ops Center', sub: 'Live Dispatch & Threat Monitoring', btnId: 'nav-security', path: '/cjstudents/admin/security/index.html' },
-            'access': { title: 'Access Control', sub: 'Visitor Gateway Activity', btnId: 'nav-access', path: '/cjstudents/admin/access/index.html' },
-            'communication': { title: 'Outreach Network', sub: 'Student Portal Direct Messaging', btnId: 'nav-communication', path: '/cjstudents/admin/communication/index.html' },
-            'driver': { title: 'Transport Ops', sub: 'Fleet Tracking & Driver Logistics', btnId: 'nav-driver', path: '/cjstudents/admin/driver/index.html' }
+            'vetting': { title: 'Student Hub', sub: 'Automated POPIA Database Sync', btnId: 'nav-vetting', path: '/ReziFlow/cjstudents/admin/vetting/index.html' },
+            'occupancy': { title: 'Occupancy', sub: 'Live Occupancy Overview', btnId: 'nav-occupancy', path: '/ReziFlow/cjstudents/admin/occupancy/index.html' },
+            'finance': { title: 'Finance', sub: 'Automated Ledger Reconciliation', btnId: 'nav-finance', path: '/ReziFlow/cjstudents/admin/finance/index.html' },
+            'inspections': { title: 'Facility Inspections', sub: 'Pre-Occupancy Binding Ledger', btnId: 'nav-inspections', path: '/ReziFlow/cjstudents/admin/inspections/index.html' },
+            'housekeeping': { title: 'Housekeeping Ops', sub: 'Sanitation & Cleaning Logistics', btnId: 'nav-housekeeping', path: '/ReziFlow/cjstudents/admin/housekeeping/index.html' },
+            'maintenance': { title: 'Facility Maintenance Ops', sub: 'Ticket Resolution & Asset Routing', btnId: 'nav-maintenance', path: '/ReziFlow/cjstudents/admin/maintenance/index.html' },
+            'security': { title: 'Security Ops Center', sub: 'Live Dispatch & Threat Monitoring', btnId: 'nav-security', path: '/ReziFlow/cjstudents/admin/security/index.html' },
+            'access': { title: 'Access Control', sub: 'Visitor Gateway Activity', btnId: 'nav-access', path: '/ReziFlow/cjstudents/admin/access/index.html' },
+            'communication': { title: 'Outreach Network', sub: 'Student Portal Direct Messaging', btnId: 'nav-communication', path: '/ReziFlow/cjstudents/admin/communication/index.html' },
+            'driver': { title: 'Transport Ops', sub: 'Fleet Tracking & Driver Logistics', btnId: 'nav-driver', path: '/ReziFlow/cjstudents/admin/driver/index.html' }
         };
 
         // GLOBAL UTILS
@@ -210,7 +210,7 @@
             if (window.innerWidth < 1024) window.toggleSidebar();
 
             if (!isSystemLoad) {
-                const newUrl = engineId === 'vetting' ? '/cjstudents/admin/' : `/cjstudents/admin/?tab=${engineId}`;
+                const newUrl = engineId === 'vetting' ? '/ReziFlow/cjstudents/admin/' : `/ReziFlow/cjstudents/admin/?tab=${engineId}`;
                 window.history.pushState({ engineId }, title, newUrl);
             }
 
